@@ -1,0 +1,12 @@
+<h1>🍔 Staff Hamburgeria</h1>
+
+<div *ngFor="let o of orders" style="border:1px solid #ccc; margin:10px; padding:10px">
+
+  <h3>Ordine #{{o.id}}</h3>
+  <p>Status: {{o.status}}</p>
+
+  <button (click)="setStatus(o.id, 'IN_PREPARAZIONE')">In preparazione</button>
+  <button (click)="setStatus(o.id, 'PRONTO')">Pronto</button>
+  <button (click)="setStatus(o.id, 'SERVITO')">Servito</button>
+
+</div>
